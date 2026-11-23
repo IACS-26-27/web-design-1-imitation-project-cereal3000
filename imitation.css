@@ -72,7 +72,7 @@ img {
 }
 
 .middle {
-  font-family: "Google Sans Flex";
+  font-family: "Google Sans Flex", sans-serif;
   max-width: 4.6875in;
   display: flex;
   height: 1.9375in;
@@ -86,7 +86,7 @@ width: 2.71875in;
 
 .yap2 {
   width: 1.96875in;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: bold;
   padding-left: 0.1875in;
   padding-right: 0.125in;
@@ -98,4 +98,19 @@ width: 2.71875in;
 
 .aleo {
   font-family: "Aleo", serif;
+}
+
+.seehow {
+  font-family: "Google Sans Flex", sans-serif;
+  padding-top: 0.125in;
+  padding-left: 0.21875in;
+  padding-right: 1.7in;
+  color: white;
+  padding-bottom: 0.21875in;
+}
+
+.bottom {
+  background-color: rgb(255,0,0);
+  height: 0.625in;
+  max-width: 4.6875in;
 }
