@@ -2,7 +2,7 @@
 .top {
   display:flex;
   flex-direction: row;
-  background-color: #9adfd1;
+  background-color: #a5d7cd;
   max-width: 4.6875in;
   height: 0.6875in;
   padding-top: 0.15625in;
@@ -45,9 +45,10 @@ img {
 }
 
 .yap {
-  background-color:#9adfd1;
+  background-color:#a5d7cd;
   max-width: 4.6875in;
   height: 1in;
+  color:rgb(56, 67, 27)
 }
 
 .paragraph {
@@ -61,6 +62,9 @@ img {
 
 .midtitle {
   max-width: 4.6875in;
+  height: 0.5in;
+  color:rgb(56, 67, 27);
+  background-color: rgb(97, 184, 30)
 }
 
 .toptxt {
@@ -68,7 +72,6 @@ img {
   padding-left: 0.25in;
   height: 0.25in;
   padding-top: 0.15625in;
-  background-color: rgb(97,184,30);
 }
 
 .middle {
@@ -80,8 +83,16 @@ img {
 }
 
 .list {
-font-size: 11px;
+font-size: 12px;
 width: 2.71875in;
+line-height: 0.15in;
+height: 1.4375in;
+color: rgb(56, 67, 27);
+border-right: 1px dashed rgb(255,0,0);
+}
+
+ul {
+margin-top: 0px;
 }
 
 .yap2 {
@@ -90,6 +101,7 @@ width: 2.71875in;
   font-weight: bold;
   padding-left: 0.1875in;
   padding-right: 0.125in;
+  color: rgb(51, 103, 23);
 }
 
 .google-sans-flex {
